@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "K3: certified analytic geometry on an explicit K3 surface"
+message: >-
+  If you use this software or its certificates, please cite the concept DOI
+  below; it resolves to the latest deposited version.
+type: software
+authors:
+  - family-names: "de La Fournière"
+    given-names: "Brieuc"
+repository-code: "https://github.com/Arithmon/K3"
+abstract: >-
+  A finite holomorphic atlas on an explicit K3 surface whose chart domains,
+  transitions and branch continuations are machine-checked rather than
+  asserted. Sixty chart types, exact transitions over Q, outward-rounded
+  arithmetic elsewhere. No Ricci-flat metric is claimed. One command checks
+  nine of the fourteen certificates.
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22047469
+    description: Concept DOI of the certified K3 atlas.
+  - type: doi
+    value: 10.5281/zenodo.22306837
+    description: Version DOI of the standalone v2 deposit (2026-09-04).
+version: "2"
+date-released: "2026-09-04"
+keywords:
+  - K3 surface
+  - certified computation
+  - interval arithmetic
+  - holomorphic atlas
+license: MIT

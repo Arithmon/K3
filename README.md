@@ -14,7 +14,7 @@ that are cheap to re-run and check the fingerprints of the ones that are not.
 ## Verifying
 
 ```
-python3 verification/verify.py            # full verification, about two minutes
+python3 verification/verify.py            # full verification, about three minutes
 python3 verification/verify.py --quick    # hashes only, no replay
 ```
 

@@ -27,9 +27,12 @@ HISTORICAL metric convention (inherited from the polish route):
 
   This is NOT the standard holomorphic chain-rule pullback (which would give
   W^T.gI rather than W-dagger.gI), but the convention against which the witness
-  was fitted AND certified. Both forms are valid Hermitian ones;
-  only the polish convention is consistent with epsilon = 2.824e-4 and the
-  mini-cover 2048/2048.
+  was fitted AND certified. Both forms are Hermitian, but only the W^T form is
+  the pullback of the complex Hessian: measured by finite differences, the
+  chart Hessian built with W-dagger is off by up to 0.489, the W^T one by
+  1.5e-7. Only the polish convention is consistent with epsilon = 2.824e-4 and
+  the mini-cover 2048/2048; no certificate of this repository calls the two
+  routines below.
 
 Projective scalar residual (invariant under the frame U against V):
     r_0 = log det g - log det(U-dagger U) + log jjh,
@@ -313,8 +316,9 @@ def sphere_horizontal_frame(Z, W):
 
 
 def chart_metric(Z, W, M, coeffs, basis, multis, midx, want_element_data=False):
-    """g_chart (K,2,2) is the pullback of the complex Hessian of K in the
-    (u,v) coordinates. EXPECTED as input: (Z, W) = (z, U) already passed
+    """g_chart (K,2,2) is the chart metric in the historical W-dagger
+    convention of this module (see the header), in the (u,v) coordinates; it is
+    NOT the holomorphic pullback of the complex Hessian of K, which uses W^T. EXPECTED as input: (Z, W) = (z, U) already passed
     through sphere_horizontal_frame; the caller converts once. Ambient
     formula: the rho block plus sum c.T_raw minus f.U-dagger U.
     Positivity is guaranteed (the witness certifies 4000/4000 on this
@@ -419,7 +423,8 @@ def basis_chart_derivs(basis, m, p, s, midx, Z, W):
     basis functions.
 
     Warning: DIAGNOSTIC ONLY. This routine builds the Laplacian in STRONG
-    FORM (the complex Hessian by chain rule plus corrections) and is used
+    FORM (a chain-rule Hessian in the historical W-dagger convention plus
+    corrections; it is not the complex Hessian, see the module header) and is used
     only for the self-adjointness test. The core spectral pivot now goes
     through the weak form (matrices M, K): the ownership partition creates
     artificial fluxes that the weak form eliminates.
