@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arithmon-k3"
+version = "1.0.0rc3"
+description = "Standalone offline K3 atlas companion, deterministic notebook generator, and receipt auditor"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Brieuc de La Fournière" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["arithmon_k3*"]

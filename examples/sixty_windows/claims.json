@@ -1,0 +1,44 @@
+{
+  "public_atlas_commit": "5099b353ced04e9d3736ac0be3c874a8af998937",
+  "verifier_sha256": "cc1684b488f72c7227e6b31dae4c785b1be22e4c169e04610999a922573ed9c6",
+  "existing_zenodo_concept_doi": "10.5281/zenodo.22047469",
+  "metric_status": "NOT_INCLUDED",
+  "g2_in_verdict": false,
+  "schema_version": "arithmon.k3.reference/1",
+  "receipt_schema": "arithmon.k3.receipt/1",
+  "package_version": "1.0.0rc3",
+  "profile": "branch-radii",
+  "result_sha256": {
+    "offline": "a64868a6639d9b387489bb7f6649ad89ee9750e44027296959a9258bbb828c65",
+    "quick": "a50e5246b2b902d25d2ee08a8fb44d30e4237a5875a8f3a7ac57647b1c199261",
+    "atlas": "206a166b1aac30881028789bf7be651eb0d2f8f86566f3564303871dc2b37cd5"
+  },
+  "chart_reference_sha256": "d0fd3a69934066b181ec85c1e9b4c5f275c457bdeb0935aaddddc439df349d98",
+  "real_part_bounds_sha256": "29a7cc7742bd2be4208e3486d014a13861407c24e5f92be0da2fe4baf00e2766",
+  "real_part_bounds_csv_sha256": "f525ec27b1c197e5adad705b8994f740bd7f730f439fe2b0b689a3aa1ba440c4",
+  "polydisk_radii_csv_sha256": "84d022336a525faf45187144d9f5d5cb59d73dec657da3ea51bc6d010b37fa6b",
+  "polydisk_radii_sha256": "cc61b82be6bf6526be0fd6d923dd29a6453892ec44ccee03df3c83cd82f03ed5",
+  "claims": {
+    "smoothness": {
+      "vandermonde_minors": 20
+    },
+    "coordinate_radii": {
+      "squared_points": 1,
+      "charts": 60,
+      "real_part_brackets": 54,
+      "polydisk_brackets": 60,
+      "improved_triangle_bounds": 59,
+      "grid_denominator": 65536
+    },
+    "symmetry": {
+      "group_order": 64,
+      "generic_strict_representatives": 1
+    },
+    "atlas": {
+      "full_replays": 5,
+      "recomputed_boxes": 71807792,
+      "digest_only": 3,
+      "declared_stale_pins": 5
+    }
+  }
+}

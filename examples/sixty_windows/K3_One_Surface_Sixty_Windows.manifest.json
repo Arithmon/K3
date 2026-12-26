@@ -1,0 +1,42 @@
+{
+  "build_declared_manifest": {
+    "config_cell_id": "k3-config",
+    "encoding": "utf-8",
+    "include_branch_radii": true,
+    "line_ending": "LF",
+    "manifest_version": "arithmon.k3.notebook/1",
+    "package_version": "1.0.0rc3",
+    "schema_version": "arithmon.k3.receipt/1",
+    "scientific_cells": [
+      {
+        "id": "k3-sec01-code",
+        "sha256": "a0a9054936e3464f84dcbe4020a12e871eb657121921bf3df5a916b6d8b9409d"
+      },
+      {
+        "id": "k3-sec02-code",
+        "sha256": "6f16b8960e04ccb2f151e50cf72d0ba5e1bd245809a048b036198866bc7f4135"
+      },
+      {
+        "id": "k3-sec03-code",
+        "sha256": "adce27b8e80b10316832a170bc5e0a82ea70c76cb7d4ffee5d0129d7a4eb8d87"
+      },
+      {
+        "id": "k3-sec04-code",
+        "sha256": "2997aa8a62e12ae32e5d392f19a0cb5220cff569d690dc95bda3de73b5a056d7"
+      },
+      {
+        "id": "k3-sec06-verifier-defs",
+        "sha256": "538c82270f5fe53cb08604eba1974ce2dec096bd8ea63b083776395629de43bf"
+      },
+      {
+        "id": "k3-sec06-pack",
+        "sha256": "9e54eef57caf01cf348cbf0cd676450c3fe498fcfb0561c6f1919f6d191d2a15"
+      }
+    ],
+    "scientific_cells_aggregate_sha256": "19321d183d067fa8853bb60312a1f43abd37c974eb5324ac609051c8d2b756da",
+    "verification_constants_cell_id": "k3-verification-constants"
+  },
+  "notebook_filename": "K3_One_Surface_Sixty_Windows.ipynb",
+  "notebook_outputs_clean": true,
+  "notebook_sha256": "122f8d855277a54ddff2409bae71dce3dd6703490f45907f39b40d530ea718c4"
+}
