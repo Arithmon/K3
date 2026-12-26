@@ -30,7 +30,7 @@ python3 -m arithmon_k3 run --mode quick --out integrity
 python3 tools/check_release.py integrity/*.zip
 python3 -m arithmon_k3 run --mode atlas --out coverage
 python3 tools/check_release.py coverage/*.zip
-python3 -I tools/check_polydisk_radii.py coverage/polydisk_radii.csv
+python3 -P tools/check_polydisk_radii.py coverage/polydisk_radii.csv
 ```
 
 | Mode | Additional work beyond local geometry |

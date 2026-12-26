@@ -34,8 +34,8 @@ All polynomials $L, N, P$ have rational coefficients and degree at most $4$ in $
 
 ## Summary of Results (Grid Step `1/65536`)
 
-- **60 consecutive grid brackets `(last_safe_m, first_zero_disk_m)`** — grid brackets only, not closed-form expressions for continuous critical radii.
-- **54/54 exact agreement** with the real-part criterion on `exact_grid` charts; **6/6** remaining `lower_bound` charts closed by exact rational Sturm + Bernstein certification (and illustrated by optional **non-certified** 60-digit floating-point numerical corroboration in `tools/verify_complex_witnesses_mpmath.py` — 400-point scan + ternary search, approximate complex zeros with $|R_i| < 10^{-50}$; the `mpmath` script is a numerical sanity check, not a certified proof):
+- **60 consecutive grid brackets `(last_safe_m, first_zero_disk_m)`**: grid brackets only, not closed-form expressions for continuous critical radii.
+- **54/54 exact agreement** with the real-part criterion on `exact_grid` charts; **6/6** remaining `lower_bound` charts closed by exact rational Sturm + Bernstein certification (and illustrated by optional **non-certified** 60-digit floating-point numerical corroboration in `tools/verify_complex_witnesses_mpmath.py`: 400-point scan + ternary search, approximate complex zeros with $|R_i| < 10^{-50}$; the `mpmath` script is a numerical sanity check, not a certified proof):
   - `(0,2,3), g=1`: `[38491, 38492]` (`root 3`)
   - `(0,2,4), g=1`: `[34191, 34192]` (`root 4`, non-real complex zero)
   - `(1,2,3), g=4`: `[51354, 51355]` (`root 1`, non-real complex zero)

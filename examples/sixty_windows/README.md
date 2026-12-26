@@ -33,7 +33,7 @@ A second implementation checks the exported table directly by rational linear al
 
 ```bash
 python3 -m pip install sympy==1.14.0 mpmath==1.3.0
-python3 -I tools/check_polydisk_radii.py out/polydisk_radii.csv
+python3 -P tools/check_polydisk_radii.py out/polydisk_radii.csv
 ```
 
 The optional atlas experiment replays a [pinned publication](https://github.com/Arithmon/K3/tree/5099b353ced04e9d3736ac0be3c874a8af998937). Its coverage calculation and the local branch experiment answer different questions. Three atlas artifacts are checked by digest only. This release contains no global Ricci-flat metric certificate.
